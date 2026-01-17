@@ -1,7 +1,9 @@
 const Search = () => {
     return (
         <header>
-            <h2 className="header__title">Search it. Explore it. Buy it.</h2>
+            <div className="header__content">
+                <h2 className="header__title">Your vision. Your future. Your home.</h2>
+            </div>
             <input
                 type="text"
                 className="header__search"
